@@ -151,5 +151,22 @@ function confirm_(token) {
   if(rows[i][COL.status]!=='Pending') return fail_('This registration is no longer available.');
   sheet.getRange(i+2,COL.status+1).setValue('Applied');
   sheet.getRange(i+2,COL.confirmed+1).setValue(new Date().toISOString());
+  notify_(rows[i]);
   return {ok:true};
+}
+/** Emails the organisers (script property NOTIFY_EMAILS, comma-separated) about a new application to review.
+ *  Never blocks the applicant's confirmation if it fails. */
+function notify_(r) {
+  try {
+    const to=(props().getProperty('NOTIFY_EMAILS')||'').trim();
+    if(!to) return;
+    const name=r[COL.first]+' '+r[COL.last];
+    const days=DAYS.filter((d,k)=>Number(r[COL.day+k])===1).map(d=>Number(d.slice(8))+' March').join(', ');
+    const dinners=[Number(r[COL.dinner1])===1?'week I':'',Number(r[COL.dinner2])===1?'week II':''].filter(Boolean).join(', ')||'none';
+    const url=SpreadsheetApp.openById(props().getProperty('SHEET_ID')).getUrl();
+    MailApp.sendEmail({to,subject:'New application to review: '+name+' · BHDH 2027',body:
+      'A new application has been confirmed and is waiting for review (status: Applied).\n\n'+
+      'Name: '+name+'\nAffiliation: '+r[COL.affiliation]+'\nEmail: '+r[COL.email]+'\nDays: '+days+'\nSocial dinners: '+dinners+'\n\n'+
+      'To accept or decline it, open the spreadsheet and change the Status column:\n'+url});
+  } catch (_) {}
 }
