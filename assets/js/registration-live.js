@@ -86,6 +86,10 @@
       });
     }
   }
+  // Overview page: show whether applications are open (text updates automatically).
+  if ($('reg-fact')) {
+    request('status').then(r => { $('reg-fact').textContent = r.ok && r.open ? 'Open · apply now' : 'Opens soon'; }).catch(() => {});
+  }
   if ($('participants-live')) {
     $('participants-notice').hidden=true; $('participants-live').hidden=false;
     const list=$('live-participant-list'), count=$('live-participant-count'), message=$('live-participant-message');
