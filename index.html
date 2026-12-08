@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Black holes, detectors and holography</title>
-  <meta name="description" content="A two-week workshop at IGAP, Trieste, 8–19 March 2027: black holes, light-ray detectors and holography.">
+  <title>Overview · Black holes, detectors and holography</title>
+  <meta name="description" content="About the workshop Black holes, detectors and holography at IGAP, Trieste, 8–19 March 2027.">
   <meta name="theme-color" content="#05060a">
 
   <!-- Link previews (Slack, WhatsApp, X, ...). Once the site is online, replace
@@ -12,8 +12,8 @@
        https://YOUR-USERNAME.github.io/black-holes-workshop/assets/img/og-image.jpg -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Black holes, detectors and holography · IGAP Trieste, 8–19 March 2027">
-  <meta property="og:description" content="A two-week workshop at IGAP, Trieste, 8–19 March 2027: black holes, light-ray detectors and holography.">
-  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:description" content="About the workshop Black holes, detectors and holography at IGAP, Trieste, 8–19 March 2027.">
+  <meta property="og:image" content="https://paoloarnaudo96.github.io/black-holes-workshop/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="home">
+<body class="page">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ===================== NAVIGATION (same on every page) ===================== -->
@@ -33,46 +33,85 @@
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="overview.html">Overview</a></li>
+        <li><a href="index.html" aria-current="page">Overview</a></li>
         <li><a href="programme.html">Programme</a></li>
-        <li><a href="open-problems.html">Open problems</a></li>
-        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="open-problems.html">Experimental sessions</a></li>
+        <li><a href="participants.html">Participants</a></li>
         <li><a href="practical.html">Practical info</a></li>
         <li><a href="social.html">Social</a></li>
-        <li><a class="nav-cta" href="registration.html">Register</a></li>
+        <li><a class="nav-cta" href="registration.html">Apply to attend</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <!-- Live black hole: drawn by assets/js/blackhole.js. The div below is the fallback picture. -->
+    <!-- ===================== PAGE TITLE ===================== -->
+    <section class="hero page-hero overview-hero">
+      <!-- Original live black hole and detector ring; fallback when WebGL is unavailable. -->
       <div class="hero-fallback" aria-hidden="true"></div>
       <canvas id="bh-canvas" aria-hidden="true"></canvas>
       <canvas id="bh-hud" aria-hidden="true"></canvas>
-
       <div class="hero-content">
         <div class="hero-text">
-          <p class="eyebrow rise">IGAP Workshop · Trieste 2027</p>
-          <h1 class="rise">
-            <span class="line">Black holes,</span>
-            <span class="line"><em>detectors</em> <span class="amp">and</span></span>
-            <span class="line">holography</span>
-          </h1>
-          <p class="hero-lede rise">Horizons in the bulk, detectors at infinity, and the boundary that knows about both. Two weeks of talks, blackboards and long discussions on the Adriatic coast.</p>
-          <dl class="hero-meta rise">
-            <div><dt>Dates</dt><dd>8–19 March 2027</dd></div>
-            <div><dt>Venue</dt><dd>IGAP · Trieste</dd></div>
-          </dl>
-          <div class="hero-actions rise">
-            <a class="btn btn-primary" href="registration.html">Register <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn" href="overview.html">About the workshop</a>
+          <p class="eyebrow rise">01 · Overview</p>
+          <h1 class="rise">Black Holes, Detectors<br>and Holography</h1>
+          <p class="lede overview-subtitle rise">Black Hole Perturbations and Holography: <span class="edition-switcher"><button type="button" class="edition-toggle" aria-expanded="false" aria-controls="edition-options">part II <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="edition-options" id="edition-options" hidden><a href="index.html" aria-current="page">part II <span class="edition-current" aria-hidden="true">✓</span></a><a href="https://indico.cern.ch/event/1597045/" target="_blank" rel="noopener noreferrer" aria-label="part I (opens in a new tab)">part I <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 11 11 5M5 5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <dl class="facts overview-facts reveal">
+          <div><dt>Dates</dt><dd>8–19 March 2027</dd></div>
+          <div><dt>Venue</dt><dd>IGAP, Trieste</dd></div>
+          <div><dt>Registration</dt><dd><a class="link" href="registration.html">Opens soon</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== THEMES ===================== -->
+    <section class="section overview-themes-section" aria-label="Scientific description">
+      <div class="wrap overview-themes-layout">
+        <!-- To edit the scientific description, change the paragraph below. -->
+        <div class="prose overview-themes reveal">
+          <p>Recent progresses in the study of black hole perturbations have driven important developments into the understanding of their gravitational dynamics and their holographic dual strongly coupled systems. Further progress has also been made in understanding how dynamical gravity and bulk geometry emerge from strongly coupled systems.</p>
+          <p>This yields the need for a platform where researchers of these fields can collaborate and share insights. This program aims to provide such a platform. A range of topics will be covered in this event, including black hole perturbations, boundary signatures of bulk geometry and conformal field theories at finite temperature.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ORGANISERS ===================== -->
+    <section class="section overview-organisers" aria-labelledby="organisers-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 id="organisers-title">Organisers</h2>
+        </div>
+        <!-- To edit: change name, initials, affiliation and email (both the mailto link and its text). -->
+        <div class="people">
+          <div class="person reveal">
+            <span class="avatar">PA</span>
+            <div><div class="name">Paolo Arnaudo</div><div class="aff">University of Southampton</div></div>
+            <a class="organiser-email link" href="mailto:P.Arnaudo@soton.ac.uk">P.Arnaudo@soton.ac.uk</a>
+          </div>
+          <div class="person reveal" data-delay="80">
+            <span class="avatar">RK</span>
+            <div><div class="name">Robin Karlsson</div><div class="aff">University of Oxford</div></div>
+            <a class="organiser-email link" href="mailto:robin.karlsson@balliol.ox.ac.uk">robin.karlsson@balliol.ox.ac.uk</a>
+          </div>
+          <div class="person reveal" data-delay="160">
+            <span class="avatar">CI</span>
+            <div><div class="name">Cristoforo Iossa</div><div class="aff">University of Geneva</div></div>
+            <a class="organiser-email link" href="mailto:cristoforo.iossa@unige.ch">cristoforo.iossa@unige.ch</a>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
+
+  <div class="sky" aria-hidden="true"></div>
   <script src="assets/js/site.js"></script>
   <script src="assets/js/blackhole.js"></script>
 </body>

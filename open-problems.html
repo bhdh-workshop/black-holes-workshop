@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Open problems · Black holes, detectors and holography</title>
-  <meta name="description" content="Open-problems sessions at the workshop Black holes, detectors and holography.">
+  <title>Experimental sessions · Black holes, detectors and holography</title>
+  <meta name="description" content="A collective experiment in AI-assisted research at the workshop Black holes, detectors and holography.">
   <meta name="theme-color" content="#05060a">
 
   <!-- Link previews (Slack, WhatsApp, X, ...). Once the site is online, replace
@@ -12,8 +12,8 @@
        https://YOUR-USERNAME.github.io/black-holes-workshop/assets/img/og-image.jpg -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Black holes, detectors and holography · IGAP Trieste, 8–19 March 2027">
-  <meta property="og:description" content="Open-problems sessions at the workshop Black holes, detectors and holography.">
-  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:description" content="A collective experiment in AI-assisted research at the workshop Black holes, detectors and holography.">
+  <meta property="og:image" content="https://paoloarnaudo96.github.io/black-holes-workshop/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -33,13 +33,13 @@
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="overview.html">Overview</a></li>
+        <li><a href="index.html">Overview</a></li>
         <li><a href="programme.html">Programme</a></li>
-        <li><a href="open-problems.html" aria-current="page">Open problems</a></li>
-        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="open-problems.html" aria-current="page">Experimental sessions</a></li>
+        <li><a href="participants.html">Participants</a></li>
         <li><a href="practical.html">Practical info</a></li>
         <li><a href="social.html">Social</a></li>
-        <li><a class="nav-cta" href="registration.html">Register</a></li>
+        <li><a class="nav-cta" href="registration.html">Apply to attend</a></li>
       </ul>
     </nav>
   </header>
@@ -47,225 +47,60 @@
   <main id="main">
     <!-- ===================== PAGE TITLE ===================== -->
     <section class="page-hero">
-      <img class="bh-art" src="assets/img/blackhole.jpg" alt="" width="900" height="900">
       <div class="wrap">
-        <p class="eyebrow rise">03 · Open problems</p>
-        <h1 class="rise">Bring a <em>problem</em></h1>
-        <p class="lede rise">We are planning discussion sessions on open problems proposed by the participants.</p>
+        <p class="eyebrow rise">03 · Experimental sessions</p>
+        <h1 class="rise">Experimental <em>sessions</em></h1>
+        <p class="lede rise">A collective experiment in AI-assisted research.</p>
       </div>
     </section>
 
-    <!-- ===================== THE IDEA ===================== -->
-    <section class="section">
-      <div class="wrap split">
-        <div class="aside reveal">
-          <p class="label">The idea</p>
-          <h2 class="title mt-1">How it would work</h2>
-        </div>
-        <div>
-          <div class="steps">
-            <div class="step reveal"><div><h3>Propose a problem</h3><p>An open question in the workshop themes that you would love to see solved.</p></div></div>
-            <div class="step reveal"><div><h3>Discuss it with an AI</h3><p>Is it a real advance? Ambitious but reachable? Where does it lead?</p></div></div>
-            <div class="step reveal"><div><h3>Share the conversation</h3><p>As a short .md file: we will use them to guide the discussions.</p></div></div>
-          </div>
-          <p class="muted mt-2 reveal">Details will follow.</p>
+    <!-- ===================== THE EXPERIMENT ===================== -->
+    <section class="section tight">
+      <div class="wrap">
+        <div class="prose experiment-intro reveal">
+          <p>As a community, we are trying to understand how to interact with AI effectively in our research. With this in mind, we would like to try a collective experiment during the programme.</p>
+          <p>We invite participants to propose an ambitious research problem and explore it through a critical conversation with an AI of their choice, assessing its feasibility, identifying obstacles and looking for simpler avatars and possible research directions.</p>
+          <p>Participants will share their explorations as Markdown (.md) files before the conference. The organisers will review the contributions and prepare interactive presentations for two dedicated discussion sessions, one each week, where we will discuss both the proposed problems and our experience of using AI to explore them.</p>
         </div>
       </div>
     </section>
 
-    <!-- ===================== EXAMPLE ===================== -->
-    <section class="section" id="example">
+    <!-- ===================== OPTIONAL STARTING PROMPT ===================== -->
+    <section class="section tight">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="label">Simulated example</p>
-          <h2>What a submission might look like</h2>
+          <p class="label">Suggested prompt</p>
+          <h2>A possible starting point</h2>
+          <p>There is no prescribed way to conduct the conversation. Feel free to adapt this prompt to your own approach.</p>
         </div>
+        <div class="prompt-box experiment-prompt reveal">
+          <button class="copy-btn" type="button" data-copy="#research-prompt" aria-label="Copy suggested prompt">Copy</button>
+          <pre id="research-prompt">I would like to explore an ambitious open problem in theoretical physics with you. Act as a critical scientific interlocutor, rather than simply trying to solve it.
 
-        <div class="chat-window reveal">
-          <div class="chat-bar">
-            <span class="chat-file"><span class="dot"></span>example-open-problem.md</span>
-            <div class="tabs tabs-sm" role="tablist" aria-label="Example view">
-              <button role="tab" id="t-chat" aria-controls="p-chat" aria-selected="true">Conversation</button>
-              <button role="tab" id="t-md" aria-controls="p-md" aria-selected="false" tabindex="-1">The .md file</button>
-            </div>
-          </div>
+Let us assess the significance and feasibility of the problem, identify the main obstacles and explore simpler avatars, limiting cases and concrete first steps.
 
-          <div class="tabpanel" id="p-chat" role="tabpanel" aria-labelledby="t-chat">
-            <div class="summary-card">
-              <p class="label">The participant's summary</p>
-              <p class="one-line">“Do energy-flux correlations around a localized perturbation in a holographic plasma contain late-time information beyond hydrodynamics?”</p>
-              <div class="summary-list"><ul>
-<li><strong>Advance?</strong> The one-point flux is known (linear response); the connected two-point function is much less explored.</li>
-<li><strong>Reachable?</strong> Start from the hydrodynamic or the eikonal limit.</li>
-<li><strong>Opens up:</strong> thermal bootstrap, jets in the quark–gluon plasma, what observers learn about horizons.</li>
-<li><strong>Surprise:</strong> late-time physics beyond hydrodynamics.</li>
-</ul></div>
-            </div>
-            <div class="chat">
-            <div class="msg me">
-              <span class="who" aria-hidden="true">You</span>
-              <div><div class="msg-meta">Participant</div><div class="bubble"><p>I'd like to propose an open problem for a workshop on black holes, detectors and holography.</p>
-<p>Energy correlators are well understood in the vacuum of CFTs, also at strong coupling via holography. What do such detectors measure in a <strong>thermal</strong> state, e.g. for a localized perturbation in a holographic plasma dual to a black brane? Could they see the horizon, for instance its quasinormal modes?</p>
-<p>Please be critical: is it a real advance, is it ambitious but achievable, and what would it open up?</p></div></div>
-            </div>
-            <div class="msg ai">
-              <span class="who" aria-hidden="true">AI</span>
-              <div><div class="msg-meta">AI model</div><div class="bubble"><p>Interesting, but first a problem with the definition.</p>
-<p><strong>The observable isn't well defined yet.</strong> In an infinite thermal state the energy flux integrated along null infinity diverges, and your perturbation is thermalised by the plasma: at late times it spreads at most as sound (c<sub>s</sub> = 1/√3) and is damped, so very little of it "reaches null infinity". Possible fixes:</p>
-<ul>
-<li><strong>detectors at finite distance:</strong> the flux through a sphere of radius R, versus time and angle;</li>
-<li><strong>finite volume:</strong> a global AdS black hole;</li>
-<li><strong>hard probes:</strong> an energetic excitation that partly escapes, as for jets in a quark–gluon plasma.</li>
-</ul>
-<p>Which one do you have in mind?</p></div></div>
-            </div>
-            <p class="chat-note"><span>Why this works</span>The model questions the definition before judging the idea.</p>
-            <details class="chat-more">
-              <summary>Show the rest of the conversation <span>(4 messages)</span></summary>
-              <div class="chat-more-inner">
-            <div class="msg me">
-              <span class="who" aria-hidden="true">You</span>
-              <div><div class="msg-meta">Participant</div><div class="bubble"><p>The first one: the flux through a sphere of radius R in a black-brane background, and the connected correlation of the fluxes at two angles.</p></div></div>
-            </div>
-            <div class="msg ai">
-              <span class="who" aria-hidden="true">AI</span>
-              <div><div class="msg-meta">AI model</div><div class="bubble"><p>Then it's a sharp question.</p>
-<p><strong>Advance?</strong> Partly. The one-point flux is linear response, fixed by the known retarded correlator and quasinormal spectrum. The connected two-point function needs thermal three-point data and is much less explored, but check the literature yourself: I may be missing work.</p>
-<p><strong>Achievable?</strong> The full problem is hard. A realistic first step is a limit: the hydrodynamic regime (large R, late times) or an eikonal regime.</p>
-<p><strong>What it opens up:</strong> the thermal bootstrap and quasinormal modes from boundary data; energy correlators of jets in the quark–gluon plasma; what a distant observer can learn about a horizon.</p>
-<p>What would <em>surprise</em> you in the answer?</p></div></div>
-            </div>
-            <p class="chat-note"><span>Why this works</span>It separates what is known from what is new, and admits what it doesn&#x27;t know.</p>
-            <div class="msg me">
-              <span class="who" aria-hidden="true">You</span>
-              <div><div class="msg-meta">Participant</div><div class="bubble"><p>A late-time, horizon-sensitive contribution that hydrodynamics misses.</p></div></div>
-            </div>
-            <div class="msg ai">
-              <span class="who" aria-hidden="true">AI</span>
-              <div><div class="msg-meta">AI model</div><div class="bubble"><p>A good, falsifiable target: either you confirm the effective theory in a new observable, or you find a violation. Watch out for hydrodynamic long-time tails (suppressed at large N) and for the order of limits. Your one-liner could be:</p>
-<blockquote>
-<p>Do energy-flux correlations around a localized perturbation in a holographic plasma contain late-time information beyond hydrodynamics?</p>
-</blockquote></div></div>
-            </div>
-              </div>
-            </details>
-            </div>
-          </div>
+Challenge my assumptions and your own suggestions. Distinguish established results from conjectures and be explicit about uncertainties.
 
-          <div class="tabpanel" id="p-md" role="tabpanel" aria-labelledby="t-md" hidden>
-            <pre class="md-source">---
-name: A. Participant (simulated example)
-affiliation: Example University
-title: Energy-flux correlations in a holographic plasma
-model: any AI model
-share: yes
----
+The problem I would like to explore is:
 
-# Energy-flux correlations in a holographic plasma
+[Describe your problem.]</pre>
+        </div>
+      </div>
+    </section>
 
-&gt; Simulated example written by the organisers to illustrate the format.
-
-## The problem in one line
-
-Do energy-flux correlations around a localized perturbation in a holographic plasma contain late-time information beyond hydrodynamics?
-
-## My summary
-
-- **Advance?** The one-point flux is known (linear response); the connected two-point function is much less explored.
-- **Reachable?** Start from the hydrodynamic or the eikonal limit.
-- **Opens up:** thermal bootstrap, jets in the quark–gluon plasma, what observers learn about horizons.
-- **Surprise:** late-time physics beyond hydrodynamics.
-
-## Conversation
-
-### Me
-
-I&#x27;d like to propose an open problem for a workshop on black holes, detectors and holography.
-
-Energy correlators are well understood in the vacuum of CFTs, also at strong coupling via holography. What do such detectors measure in a **thermal** state, e.g. for a localized perturbation in a holographic plasma dual to a black brane? Could they see the horizon, for instance its quasinormal modes?
-
-Please be critical: is it a real advance, is it ambitious but achievable, and what would it open up?
-
-### AI
-
-Interesting, but first a problem with the definition.
-
-**The observable isn&#x27;t well defined yet.** In an infinite thermal state the energy flux integrated along null infinity diverges, and your perturbation is thermalised by the plasma: at late times it spreads at most as sound (c_s = 1/√3) and is damped, so very little of it &quot;reaches null infinity&quot;. Possible fixes:
-
-- **detectors at finite distance:** the flux through a sphere of radius R, versus time and angle;
-- **finite volume:** a global AdS black hole;
-- **hard probes:** an energetic excitation that partly escapes, as for jets in a quark–gluon plasma.
-
-Which one do you have in mind?
-
-### Me
-
-The first one: the flux through a sphere of radius R in a black-brane background, and the connected correlation of the fluxes at two angles.
-
-### AI
-
-Then it&#x27;s a sharp question.
-
-**Advance?** Partly. The one-point flux is linear response, fixed by the known retarded correlator and quasinormal spectrum. The connected two-point function needs thermal three-point data and is much less explored, but check the literature yourself: I may be missing work.
-
-**Achievable?** The full problem is hard. A realistic first step is a limit: the hydrodynamic regime (large R, late times) or an eikonal regime.
-
-**What it opens up:** the thermal bootstrap and quasinormal modes from boundary data; energy correlators of jets in the quark–gluon plasma; what a distant observer can learn about a horizon.
-
-What would *surprise* you in the answer?
-
-### Me
-
-A late-time, horizon-sensitive contribution that hydrodynamics misses.
-
-### AI
-
-A good, falsifiable target: either you confirm the effective theory in a new observable, or you find a violation. Watch out for hydrodynamic long-time tails (suppressed at large N) and for the order of limits. Your one-liner could be:
-
-&gt; Do energy-flux correlations around a localized perturbation in a holographic plasma contain late-time information beyond hydrodynamics?
-
-</pre>
-          </div>
+    <!-- ===================== SUBMISSION DETAILS ===================== -->
+    <section class="section tight">
+      <div class="wrap">
+        <div class="announcement-panel experiment-submission reveal">
+          <span class="status-pill">TBA</span>
+          <h2>Sharing your exploration</h2>
+          <p>The submission procedure and deadline will be announced here.</p>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ===================== FOOTER (same on every page) ===================== -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-title">Black holes, detectors<br>and holography</p>
-          <p>8–19 March 2027 · IGAP, Trieste</p>
-        </div>
-        <div>
-          <h4>Workshop</h4>
-          <ul>
-            <li><a href="overview.html">Overview</a></li>
-            <li><a href="programme.html">Programme</a></li>
-            <li><a href="open-problems.html">Open problems</a></li>
-            <li><a href="speakers.html">Speakers</a></li>
-            <li><a href="registration.html">Registration</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Visiting</h4>
-          <ul>
-            <li><a href="practical.html">Practical information</a></li>
-            <li><a href="social.html">Social &amp; climbing</a></li>
-            <!-- CONTACT EMAIL: replace the text and the address below -->
-            <li><a href="mailto:"><span class="tbd">Contact email (TBA)</span></a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>Hosted by the Institute for Geometry and Physics (IGAP), Trieste</span>
-        <span>© <span data-year>2026</span> The organisers</span>
-      </div>
-    </div>
-  </footer>
 
   <div class="sky" aria-hidden="true"></div>
   <script src="assets/js/site.js"></script>

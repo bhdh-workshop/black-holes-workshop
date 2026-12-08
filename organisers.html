@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiser dashboard preview · Black holes, detectors and holography</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#05060a">
+
+  <!-- Link previews (Slack, WhatsApp, X, ...). Once the site is online, replace
+       assets/img/og-image.jpg with the full address, e.g.
+       https://YOUR-USERNAME.github.io/black-holes-workshop/assets/img/og-image.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Black holes, detectors and holography · IGAP Trieste, 8–19 March 2027">
+  <meta property="og:description" content="Register for the workshop Black holes, detectors and holography (IGAP Trieste, March 2027).">
+  <meta property="og:image" content="https://paoloarnaudo96.github.io/black-holes-workshop/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== NAVIGATION (same on every page) ===================== -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="bm" cx="50%" cy="50%" r="50%"><stop offset="0.5" stop-color="#ffd9a3"/><stop offset="0.62" stop-color="#ffb25b"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient></defs><circle cx="32" cy="32" r="26" fill="url(#bm)"/><ellipse cx="32" cy="33" rx="31" ry="6" fill="none" stroke="#ffb25b" stroke-width="2.5" transform="rotate(-9 32 33)"/><circle cx="32" cy="32" r="13" fill="#000"/></svg>
+        <span class="brand-text"><span>Black holes, detectors</span><small>&amp; holography · 2027</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="programme.html">Programme</a></li>
+        <li><a href="open-problems.html">Experimental sessions</a></li>
+        <li><a href="participants.html">Participants</a></li>
+        <li><a href="practical.html">Practical info</a></li>
+        <li><a href="social.html">Social</a></li>
+        <li><a class="nav-cta" href="registration.html">Apply to attend</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="wrap"><p class="eyebrow rise">Organiser workspace · Preview</p><h1 class="rise">Attendance <em>dashboard</em></h1><p class="lede rise">Plan the workshop day by day.</p></div></section>
+    <section class="section"><div class="wrap">
+      <div class="register-panel" id="dashboard-closed"><span class="status-pill">Not connected</span><h2>Organiser access is not available yet</h2><p>Authentication and database permissions must be configured before any real registration data can be displayed here.</p><a class="btn" href="organisers.html?demo=1">Open local demo →</a></div>
+      <div id="dashboard-demo" hidden>
+        <div class="reg-notice"><span class="status-pill">Local preview only · Not authenticated</span><p>Fictitious records from this browser only. This page is not access-protected yet. Never enter or import real participant information in the preview.</p><div class="reg-actions"><a class="link" href="registration.html?demo=1">Add test registration</a><a class="link" href="participants.html?demo=1">Participants preview</a><a class="link" href="organisers.html">Exit demo</a></div></div>
+        <div class="dashboard-metrics" id="metrics"></div>
+        <div class="register-panel dashboard-panel"><h2>Expected daily attendance</h2><div id="daily-bars" class="daily-bars" role="group" aria-label="Daily attendance"></div></div>
+        <div class="register-panel dashboard-panel"><div class="dashboard-heading"><div><h2>Attendance matrix</h2><p>Dates in March 2027.</p></div><div class="reg-actions"><button class="btn" id="seed-demo" type="button">Load sample data</button><button class="btn" id="export-demo" type="button">Export CSV</button><button class="btn" id="clear-demo" type="button">Clear test data</button></div></div><p id="dashboard-message" role="status" class="reg-count"></p><div class="reg-table-scroll"><table class="reg-table" id="attendance-table"><caption class="sr-only">Attendance by participant and date</caption><thead></thead><tbody></tbody><tfoot></tfoot></table></div></div>
+        <div class="register-panel dashboard-panel"><h2>Social dinners &amp; registration details</h2><div class="reg-table-scroll"><table class="reg-table" id="details-table"><caption class="sr-only">Private details preview using test data only</caption><thead><tr><th scope="col">Participant</th><th scope="col">Affiliation</th><th scope="col">Email</th><th scope="col">Week I</th><th scope="col">Week II</th><th scope="col">Dietary requirements</th><th scope="col">Public listing</th><th scope="col">Edit</th></tr></thead><tbody></tbody></table></div></div>
+      </div>
+    </div></section>
+  </main>
+  <div class="sky" aria-hidden="true"></div>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/registration.js"></script>
+  <script src="assets/js/registration-config.js"></script>
+  <script src="assets/js/registration-live.js"></script>
+</body>
+</html>

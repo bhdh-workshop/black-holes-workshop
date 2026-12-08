@@ -30,6 +30,46 @@
     });
   }
 
+  /* ---- Overview edition selector ---- */
+  var edition = document.querySelector(".edition-switcher");
+  if (edition) {
+    var editionButton = edition.querySelector(".edition-toggle");
+    var editionOptions = edition.querySelector(".edition-options");
+    var editionHero = edition.closest(".hero");
+    function positionEdition() {
+      editionOptions.classList.remove("opens-up", "align-left");
+      var menu = editionOptions.getBoundingClientRect();
+      var hero = editionHero.getBoundingClientRect();
+      if (menu.left < hero.left + 12) editionOptions.classList.add("align-left");
+      if (menu.bottom > Math.min(hero.bottom, window.innerHeight) - 12) {
+        editionOptions.classList.add("opens-up");
+      }
+    }
+    function closeEdition(restoreFocus) {
+      editionOptions.hidden = true;
+      editionButton.setAttribute("aria-expanded", "false");
+      if (restoreFocus) editionButton.focus();
+    }
+    editionButton.addEventListener("click", function () {
+      if (!editionOptions.hidden) { closeEdition(false); return; }
+      editionOptions.hidden = false;
+      editionButton.setAttribute("aria-expanded", "true");
+      positionEdition();
+    });
+    document.addEventListener("click", function (e) {
+      if (!edition.contains(e.target)) closeEdition(false);
+    });
+    edition.addEventListener("focusout", function (e) {
+      if (!edition.contains(e.relatedTarget)) closeEdition(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !editionOptions.hidden) closeEdition(true);
+    });
+    window.addEventListener("resize", function () {
+      if (!editionOptions.hidden) positionEdition();
+    });
+  }
+
   /* ---- header background once the page scrolls ---- */
   var header = document.querySelector(".site-header");
   function onScroll() {

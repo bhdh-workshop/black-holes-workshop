@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Black holes, detectors and holography · IGAP Trieste, 8–19 March 2027">
   <meta property="og:description" content="Register for the workshop Black holes, detectors and holography (IGAP Trieste, March 2027).">
-  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image" content="https://paoloarnaudo96.github.io/black-holes-workshop/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -33,98 +33,79 @@
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="overview.html">Overview</a></li>
+        <li><a href="index.html">Overview</a></li>
         <li><a href="programme.html">Programme</a></li>
-        <li><a href="open-problems.html">Open problems</a></li>
-        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="open-problems.html">Experimental sessions</a></li>
+        <li><a href="participants.html">Participants</a></li>
         <li><a href="practical.html">Practical info</a></li>
         <li><a href="social.html">Social</a></li>
-        <li><a class="nav-cta" href="registration.html" aria-current="page">Register</a></li>
+        <li><a class="nav-cta" href="registration.html" aria-current="page">Apply to attend</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- ===================== PAGE TITLE ===================== -->
-    <section class="page-hero">
-      <img class="bh-art" src="assets/img/blackhole.jpg" alt="" width="900" height="900">
-      <div class="wrap">
-        <p class="eyebrow rise">05 · Registration</p>
-        <h1 class="rise">Join us in <em>Trieste</em></h1>
-        <p class="lede rise">Registration opens soon and takes two minutes.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="grid grid-2" style="align-items:start">
-          <div class="register-panel reveal">
-            <span class="status-pill">Registration opens soon</span>
-            <h2>Registration form</h2>
-            <p>The form will be linked here. Places at IGAP are limited.</p>
-            <!-- WHEN THE FORM IS READY: replace the line below with
-                 <a class="btn btn-primary" href="https://LINK-TO-YOUR-FORM" target="_blank" rel="noopener">Open the registration form <span class="arrow">→</span></a>
-                 and change the status pill above to "Registration open". -->
-            <span class="btn btn-primary" aria-disabled="true">Form opens soon</span>
-            <dl class="facts mt-3" style="grid-template-columns:1fr 1fr">
-              <div><dt>Workshop</dt><dd>8–19 Mar 2027</dd></div>
-              <div><dt>Deadline</dt><dd><span class="tbd">TBA</span></dd></div>
-            </dl>
-          </div>
-          <div class="reveal" data-delay="100">
-            <p class="label">What we will ask you</p>
-            <ul class="checklist mt-2">
-              <li>Name, affiliation, email</li>
-              <li>Dates of attendance</li>
-              <li>Social dinner(s) and dietary requirements</li>
-              <li>Interest in a gong-show talk</li>
-              <li>Interest in proposing an <a class="link" href="open-problems.html">open problem</a></li>
-              <li>Interest in climbing</li>
-            </ul>
-          </div>
+    <section class="page-hero"><div class="wrap">
+      <p class="eyebrow rise">05 · Registration</p>
+      <h1 class="rise">Join us in <em>Trieste</em></h1>
+      <p class="lede rise">8–19 March 2027 · Places are limited: registrations are reviewed by the organisers.</p>
+    </div></section>
+    <section class="section registration-section"><div class="wrap reg-layout">
+      <div class="register-panel reg-form-panel">
+        <div class="reg-notice" id="reg-notice"><span class="status-pill">Registration opens soon</span><p>The registration system is not connected yet. You can preview the form below using fictitious information.</p><a class="btn" href="registration.html?demo=1">Try local demo <span class="arrow">→</span></a></div>
+        <div class="reg-notice" id="demo-notice" hidden><span class="status-pill">Local preview only</span><p>Use fictitious details only. Test registrations are stored in this browser, not sent to the organisers. This is not a live registration.</p><div class="reg-actions"><a class="link" href="participants.html?demo=1">Preview participants</a><a class="link" href="organisers.html?demo=1">Preview organiser dashboard</a><a class="link" href="registration.html">Exit demo</a></div></div>
+        <div id="live-status" class="reg-notice" hidden><h2 id="live-status-title"></h2><p id="live-status-text"></p><button type="button" class="btn btn-primary" id="confirm-registration" hidden>Confirm email address →</button><p id="live-status-error" class="reg-error" role="alert" hidden></p></div>
+        <div class="reg-how">
+          <p class="label">How it works</p>
+          <ol>
+            <li><strong>Apply</strong> with the form below.</li>
+            <li><strong>Confirm your email</strong> with the link we send you.</li>
+            <li><strong>We review</strong> all applications, as places are limited, and confirm your place by email.</li>
+          </ol>
         </div>
-      </div>
-    </section>
-
-
+        <form id="registration-form" autocomplete="off">
+          <fieldset id="reg-fields" disabled>
+            <legend class="sr-only">Registration details</legend>
+            <div hidden aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="reg-form-block"><h2>Personal information</h2><p class="reg-hint">All fields are required unless marked optional.</p>
+              <div class="reg-input-grid"><label>First name <span>*</span><input name="firstName" type="text" required maxlength="100" autocomplete="off" placeholder="First name"></label><label>Last name <span>*</span><input name="lastName" type="text" required maxlength="100" autocomplete="off" placeholder="Last name"></label></div>
+              <label>Affiliation <span>*</span><input name="affiliation" type="text" required maxlength="180" placeholder="University or research institution"></label>
+              <label>Email address <span>*</span><input name="email" type="email" required maxlength="254" autocomplete="off" placeholder="name@example.com"></label>
+            </div>
+            <div class="reg-form-block"><h2>When will you be joining us?</h2>
+              <div class="reg-actions" aria-label="Select attendance dates"><button class="btn reg-shortcut" type="button" data-pick="all">Both weeks</button><button class="btn reg-shortcut" type="button" data-pick="first">Week I</button><button class="btn reg-shortcut" type="button" data-pick="second">Week II</button><button class="btn reg-shortcut" type="button" data-pick="none">Clear</button></div>
+              <div class="attendance-week"><p class="label">Week I · March 2027</p><div class="attendance-days"><label class="day-choice"><input type="checkbox" name="days" value="2027-03-08"><span><small>Mon</small><strong>8</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-09"><span><small>Tue</small><strong>9</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-10"><span><small>Wed</small><strong>10</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-11"><span><small>Thu</small><strong>11</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-12"><span><small>Fri</small><strong>12</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label></div></div><div class="attendance-week"><p class="label">Week II · March 2027</p><div class="attendance-days"><label class="day-choice"><input type="checkbox" name="days" value="2027-03-15"><span><small>Mon</small><strong>15</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-16"><span><small>Tue</small><strong>16</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-17"><span><small>Wed</small><strong>17</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-18"><span><small>Thu</small><strong>18</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label><label class="day-choice"><input type="checkbox" name="days" value="2027-03-19"><span><small>Fri</small><strong>19</strong><span class="day-mark" aria-hidden="true"></span></span><span class="sr-only"> March 2027</span></label></div></div>
+              <p class="reg-error" id="date-error" role="alert" hidden>Please select at least one attendance day.</p>
+            </div>
+            <div class="reg-form-block"><h2>Social dinners</h2><p class="reg-hint">One dinner per week; dates and venues TBA. Select any dinners you plan to attend.</p>
+              <label class="reg-check"><input type="checkbox" name="dinners" value="week1"> Week I — date TBA</label><label class="reg-check"><input type="checkbox" name="dinners" value="week2"> Week II — date TBA</label>
+              <label>Dietary requirements (optional)<textarea name="dietary" rows="3" maxlength="500" placeholder="Any dietary requirements"></textarea></label>
+            </div>
+            <div class="reg-form-block"><h2>Participants list</h2><label class="reg-check"><input type="checkbox" name="publicListing"> I agree to have my name and affiliation listed on the public Participants page.</label><label>Name as it should appear on the list (optional)<input name="displayName" type="text" maxlength="120" placeholder="If empty: first name and last name, as above"></label><p class="reg-hint">Your email address, attendance dates and dietary information will be kept private in the live system. Listing is optional.</p></div>
+            <!-- PRIVACY NOTICE: keep it in line with how the organisers actually handle the data -->
+            <details class="reg-privacy">
+              <summary>How we use your data</summary>
+              <ul>
+                <li>Your details are collected and kept by the organisers (Paolo Arnaudo, Robin Karlsson and Cristoforo Iossa) and used only to review applications and to organise the workshop (attendance, accommodation, social dinners).</li>
+                <li>They are stored in a private Google Sheet that only the organisers can access, and are not shared with anyone else.</li>
+                <li>Dietary requirements are optional and used only for catering.</li>
+                <li>Your name (as you choose it above) and affiliation appear on the Participants page only if you tick the box above and your application is accepted.</li>
+                <li>We delete your data 12 months after the workshop. To see, correct or delete your data, or to withdraw, write to any of the organisers: <a class="link" href="mailto:P.Arnaudo@soton.ac.uk">P.Arnaudo@soton.ac.uk</a>, <a class="link" href="mailto:robin.karlsson@balliol.ox.ac.uk">robin.karlsson@balliol.ox.ac.uk</a>, <a class="link" href="mailto:cristoforo.iossa@unige.ch">cristoforo.iossa@unige.ch</a>.</li>
+              </ul>
+            </details>
+            <label class="reg-check"><input type="checkbox" name="privacy" required> I have read how my data will be used and I agree. <span>*</span></label><button class="btn btn-primary" type="submit" id="reg-submit">Save test registration <span class="arrow">→</span></button>
+            <p class="reg-error" id="form-error" role="alert" hidden></p>
+          </fieldset>
+        </form>
+        <div id="reg-success" class="reg-success" role="status" hidden><h2>Test registration saved</h2><p>No registration was sent and no email was issued.</p><div class="reg-actions"><a class="btn btn-primary" href="participants.html?demo=1">View participants →</a><a class="btn" href="organisers.html?demo=1">View attendance dashboard</a><a class="link" href="registration.html?demo=1">Add another test registration</a></div></div>
+      <div id="live-success" class="reg-success" tabindex="-1" role="status" hidden><h2 id="live-success-title"></h2><p id="live-success-text"></p><a class="btn" href="participants.html">View participants →</a></div></div>
+      <aside class="card reg-aside"><p class="label">The programme</p><h2>Two weeks at IGAP</h2><dl class="reg-facts"><div><dt>Week I</dt><dd>8–12 March 2027</dd></div><div><dt>Week II</dt><dd>15–19 March 2027</dd></div></dl><p>Knowing your planned dates helps us organise the programme, the experimental sessions and the social dinners.</p><a class="link" href="practical.html">Practical information →</a></aside>
+    </div></section>
   </main>
-
-  <!-- ===================== FOOTER (same on every page) ===================== -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-title">Black holes, detectors<br>and holography</p>
-          <p>8–19 March 2027 · IGAP, Trieste</p>
-        </div>
-        <div>
-          <h4>Workshop</h4>
-          <ul>
-            <li><a href="overview.html">Overview</a></li>
-            <li><a href="programme.html">Programme</a></li>
-            <li><a href="open-problems.html">Open problems</a></li>
-            <li><a href="speakers.html">Speakers</a></li>
-            <li><a href="registration.html">Registration</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Visiting</h4>
-          <ul>
-            <li><a href="practical.html">Practical information</a></li>
-            <li><a href="social.html">Social &amp; climbing</a></li>
-            <!-- CONTACT EMAIL: replace the text and the address below -->
-            <li><a href="mailto:"><span class="tbd">Contact email (TBA)</span></a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>Hosted by the Institute for Geometry and Physics (IGAP), Trieste</span>
-        <span>© <span data-year>2026</span> The organisers</span>
-      </div>
-    </div>
-  </footer>
-
   <div class="sky" aria-hidden="true"></div>
   <script src="assets/js/site.js"></script>
+  <script src="assets/js/registration.js"></script>
+  <script src="assets/js/registration-config.js"></script>
+  <script src="assets/js/registration-live.js"></script>
 </body>
 </html>

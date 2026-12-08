@@ -372,18 +372,6 @@
         }
       }
 
-      // label: future null infinity (wide screens only)
-      if (L.wide) {
-      var la = -0.62;
-      ctx.fillStyle = "rgba(236,232,225,0.32)";
-      ctx.font = 11 * dpr + "px 'JetBrains Mono', ui-monospace, monospace";
-      ctx.textAlign = "center";
-      ctx.save();
-      ctx.rotate(la + Math.PI / 2);
-      ctx.letterSpacing = (2 * dpr) + 'px';
-      ctx.fillText("DETECTORS AT NULL INFINITY", 0, -R - 22 * dpr);
-      ctx.restore();
-      }
       ctx.restore();
 
       if (!isStatic && Math.random() < 0.02 && hits.length < 6) {
